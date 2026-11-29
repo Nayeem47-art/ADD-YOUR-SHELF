@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+/* Palette: bottle green, linen text, brass accent.
+   Edit these values to recolor the whole app. */
+:root {
+  color-scheme: dark; /* dark native dropdowns and scrollbars */
+  --radius: 0.375rem;
+  --background: #0e2420;
+  --foreground: #ece6d6;
+  --card: #143029;
+  --card-foreground: #ece6d6;
+  --popover: #143029;
+  --popover-foreground: #ece6d6;
+  --primary: #d4a24c;
+  --primary-foreground: #0e2420;
+  --secondary: #1f4238;
+  --secondary-foreground: #ece6d6;
+  --muted: #1b3a31;
+  --muted-foreground: #9db5a9;
+  --accent: #1f4238;
+  --accent-foreground: #ece6d6;
+  --destructive: #e0644f;
+  --border: #2a4a40;
+  --input: #2f5246;
+  --ring: #d4a24c;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}
